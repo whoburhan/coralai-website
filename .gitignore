@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# build output (contains the compiled-in Firebase config)
+dist/
+
+# local env — never commit real credentials
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+
+# logs
+npm-debug.log*
+yarn-error.log*
